@@ -3,8 +3,8 @@
 (() => {
   // ===== ✏️ DATOS: edita aquí (código y observación) =====
   //  Cada registro lleva "codigo" (se busca por DP) o "solicitud" (se busca por Solicitud), y "observacion":
-  //    { "codigo": "09823-2665953736", "observacion": "..." }
-  //    { "solicitud": "11052026188089", "observacion": "..." }
+  //    { "codigo": "09823-1234567890", "observacion": "..." }
+  //    { "solicitud": "10000000000001", "observacion": "..." }
   const REGISTROS = [
     { "codigo": "12345", "observacion": "Observación de prueba" }
   ];
